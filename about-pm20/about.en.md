@@ -23,6 +23,7 @@ fn-stub: about
 * [Lists and reports](../report/about.en.html) | [via Wikidata](https://pm20-report.toolforge.org/index.en.html)
 * [Evaluated newspapers and jounals](../list/publication/about.en.html)
 * [Holdings overview](../doc/holding/about.en.html)
+* [Change log (since 2024)](changes.en.html)
 * [Documentation](../doc/about.en.html)
-* [Downloads](download.en.html)
+* [Downloads](https://doi.org/10.5281/zenodo.11472914)
 
