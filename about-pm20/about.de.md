@@ -23,6 +23,6 @@ fn-stub: about
 * [Listen und Auswertungen](../report/about.de.html) | [via Wikidata](https://pm20-report.toolforge.org/index.de.html)
 * [Genutzte Zeitungen und Zeitschriften](../list/publication/about.de.html)
 * [Bestandsübersicht](../doc/holding/about.de.html)
+* [Änderungshistorie (seit 2024)](changes.de.html)
 * [Dokumentation](../doc/about.de.html)
-* [Downloads](download.de.html)
-
+* [Downloads](https://doi.org/10.5281/zenodo.11472914)

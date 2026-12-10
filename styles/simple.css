@@ -12,6 +12,9 @@ body {
   padding-left: 6px;
   padding-right: 6px;
 }
+h2 {
+  margin-bottom: 0.1em;
+}
 
 pre, tt, code {
   font-family: Courier, monospace;
@@ -98,7 +101,8 @@ table.listing,table.listing td {
 }
 
 div.home {
-  font-size: 160%;
+  font-size: 150%;
+  margin-bottom: 1.4em;
 }
 div.home ul {
   list-style-type: none;
