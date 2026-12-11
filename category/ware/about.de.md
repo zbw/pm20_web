@@ -12,7 +12,7 @@ fn-stub: about
 
 
 
-Insgesamt 1402 Systematikstellen, 2891 Mappen (bis 1949) und 857365
+Insgesamt 1401 Systematikstellen, 2891 Mappen (bis 1949) und 857365
 Aufnahmen auf digitalisierten Mikrofilmen.
 
 Das Warenarchiv war primär nach Warenarten gegliedert, sekundär nach Ländern
@@ -428,7 +428,8 @@ ist online verfügbar.
 - [Flammfeste Textilie](i/232941/about.de.html) [(32 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID19-Fu01'></a>
 - [Flaschenverschluss](i/142467/about.de.html) [(96 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID21-02'></a>
 - [Flechtmaterial, Flechtwaren](i/142468/about.de.html) [(81 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID16-Fl02'></a>
-- [Fleisch](i/142469/about.de.html) [(10507 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Fl'></a>
+- [Fleisch](i/142469/about.de.html) [(3261 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Fl'></a>
+- [Fleisch](i/142470/about.de.html) [(7246 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Fl03'></a>
 - [Fleischereimaschine](i/142473/about.de.html) [(49 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID08-Nm03'></a>
 - [Fleischextrakt](i/142472/about.de.html) [(62 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-05'></a>
 - [Fliese](i/232288/about.de.html) [(44 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID23-07'></a>
@@ -1419,8 +1420,7 @@ ist online verfügbar.
 - [Untertagevergasung](i/231340/about.de.html) [(71 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PRB02.01.02'></a>
 - [Uran](i/232649/about.de.html) [(1971 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID07.01-Se10'></a>
 - [Uranfarbe](i/232046/about.de.html) [(1 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID13-Fl25'></a>
-- [Urenafaser](i/143996/about.de.html) [(31 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID19-Ju01'></a>
-- [Urenafaser](i/232904/about.de.html) [(3 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID19-Nf29'></a>
+- [Urenafaser](i/143996/about.de.html) [(34 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID19-Ju01'></a>
 
 #### V <a name='id_V'></a>
 
@@ -1485,8 +1485,7 @@ ist online verfügbar.
 - [Windkraftanlage](i/144040/about.de.html) [(32 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID08-Mo11'></a>
 - [Wismut](i/144041/about.de.html) [(121 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID07.01-17'></a>
 - [Wolfram](i/230945/about.de.html) [(1124 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PID07.01-20'></a>
-- [Wolle](i/144043/about.de.html) [(3120 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Wo02'></a>
-- [Wolle](i/144042/about.de.html) [(8376 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Wo'></a>
+- [Wolle](i/144042/about.de.html) [(11496 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Wo'></a>
 - [Wollfett](i/232520/about.de.html) [(22 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW05-Wo04'></a>
 - [Wollhandkrabbe](i/144045/about.de.html) [(65 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW07-Mt17'></a>
 - [Wurmsamen](i/144046/about.de.html) [(27 Aufnahmen auf digitalisiertem Mikrofilm)]{.hint}<a name='PLW04-Oe12'></a>

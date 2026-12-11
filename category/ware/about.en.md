@@ -13,7 +13,7 @@ fn-stub: about
 
 
 
-In total 1402 categories, 2891 folders (until 1949) and 857365 images on digitized microfilm.
+In total 1401 categories, 2891 folders (until 1949) and 857365 images on digitized microfilm.
 
 The Commodities/Wares archive was organized primarily by type of ware,
 seconadarily by country (or "World" for general aspects). Larger folders were
@@ -587,8 +587,8 @@ available online.
 - [Fructose, glucose](i/142481/about.en.html) [(106 images on digitized microfilm)]{.hint}<a name='PID20-Zk01'></a>
 - [Fruit](i/142483/about.en.html) [(8760 images on digitized microfilm)]{.hint}<a name='PLW04-Ob'></a>
 - [Fruit wine](i/142482/about.en.html) [(236 images on digitized microfilm)]{.hint}<a name='PID20.03-We01'></a>
-- [Fuel](i/143989/about.en.html) [(1  ware folders)]{.hint}<a name='PID13.02-Ks'></a>
 - [Fuel](i/142153/about.en.html) [(2353 images on digitized microfilm)]{.hint}<a name='PEW-01'></a>
+- [Fuel](i/143989/about.en.html) [(1  ware folders)]{.hint}<a name='PID13.02-Ks'></a>
 - [Fuel additive](i/233028/about.en.html) [(18 images on digitized microfilm)]{.hint}<a name='PID13.03-04'></a>
 - [Fuel and mixture](i/143987/about.en.html) [(4698 images on digitized microfilm)]{.hint}<a name='PID13.02-Ks03'></a>
 - [Fumaric acid](i/232741/about.en.html) [(3 images on digitized microfilm)]{.hint}<a name='PID13-Sc08'></a>
@@ -622,8 +622,8 @@ available online.
 - [Gelatin](i/142793/about.en.html) [(95 images on digitized microfilm)]{.hint}<a name='PLW05-Tp02'></a>
 - [Generator](i/142797/about.en.html) [(611 images on digitized microfilm)]{.hint}<a name='PID10-02'></a>
 - [Geophysical sensing instrument](i/143924/about.en.html) [(19 images on digitized microfilm)]{.hint}<a name='PID10-Mt09'></a>
-- [Geranium oil](i/232446/about.en.html) [(4 images on digitized microfilm)]{.hint}<a name='PID13-Ar10'></a>
 - [Geranium oil](i/142802/about.en.html) [(55 images on digitized microfilm)]{.hint}<a name='PLW04-Zp01'></a>
+- [Geranium oil](i/232446/about.en.html) [(4 images on digitized microfilm)]{.hint}<a name='PID13-Ar10'></a>
 - [Germanium](i/231984/about.en.html) [(60 images on digitized microfilm)]{.hint}<a name='PID07.01-Hm10'></a>
 - [Gifts and promotional merchandise](i/232220/about.en.html) [(78 images on digitized microfilm)]{.hint}<a name='P00-09'></a>
 - [Ginger](i/142987/about.en.html) [(103 images on digitized microfilm)]{.hint}<a name='PID20-Gw02'></a>
@@ -864,7 +864,8 @@ available online.
 - [Mauritius hemp](i/143555/about.en.html) [(24 images on digitized microfilm)]{.hint}<a name='PID19-Nf20'></a>
 - [Measuring and testing apparatus](i/143565/about.en.html) [(739 images on digitized microfilm)]{.hint}<a name='PID10-Mt'></a>
 - [Measuring and testing apparatus for liquids](i/143566/about.en.html) [(100 images on digitized microfilm)]{.hint}<a name='PID10-Mt08'></a>
-- [Meat](i/142469/about.en.html) [(10507 images on digitized microfilm)]{.hint}<a name='PLW05-Fl'></a>
+- [Meat](i/142469/about.en.html) [(3261 images on digitized microfilm)]{.hint}<a name='PLW05-Fl'></a>
+- [Meat](i/142470/about.en.html) [(7246 images on digitized microfilm)]{.hint}<a name='PLW05-Fl03'></a>
 - [Meat extract](i/142472/about.en.html) [(62 images on digitized microfilm)]{.hint}<a name='PLW05-05'></a>
 - [Meat processing machine](i/142473/about.en.html) [(49 images on digitized microfilm)]{.hint}<a name='PID08-Nm03'></a>
 - [Mechanical spring](i/142317/about.en.html) [(90 images on digitized microfilm)]{.hint}<a name='PID07.03-09'></a>
@@ -1338,8 +1339,8 @@ available online.
 - [Spruce oil, pine oil](i/142329/about.en.html) [(50 images on digitized microfilm)]{.hint}<a name='PID13-Ar02'></a>
 - [Squirrel fur](i/232580/about.en.html) [(1 images on digitized microfilm)]{.hint}<a name='PLW05-Hf13'></a>
 - [Stabilizer](i/232339/about.en.html) [(3 images on digitized microfilm)]{.hint}<a name='PID13.03-03'></a>
-- [Stamp](i/231644/about.en.html) [(6 images on digitized microfilm)]{.hint}<a name='PID04-Bm06'></a>
 - [Stamp](i/142154/about.en.html) [(273 images on digitized microfilm)]{.hint}<a name='PVK04.02'></a>
+- [Stamp](i/231644/about.en.html) [(6 images on digitized microfilm)]{.hint}<a name='PID04-Bm06'></a>
 - [Standards Committee for the Graphic Industry (DIN)](i/143618/about.en.html) [(136 images on digitized microfilm)]{.hint}<a name='P00-01'></a>
 - [Standards committee of the German industry (DIN, RAL)](i/143619/about.en.html) [(1216 images on digitized microfilm)]{.hint}<a name='P00-02'></a>
 - [Starch](i/143904/about.en.html) [(666 images on digitized microfilm)]{.hint}<a name='PID20-Nm05'></a>
@@ -1481,8 +1482,7 @@ available online.
 - [Uranium](i/232649/about.en.html) [(1971 images on digitized microfilm)]{.hint}<a name='PID07.01-Se10'></a>
 - [Uranium pigment](i/232046/about.en.html) [(1 images on digitized microfilm)]{.hint}<a name='PID13-Fl25'></a>
 - [Urea](i/231710/about.en.html) [(57 images on digitized microfilm)]{.hint}<a name='PID13-Du11'></a>
-- [Urena fiber](i/143996/about.en.html) [(31 images on digitized microfilm)]{.hint}<a name='PID19-Ju01'></a>
-- [Urena lobata](i/232904/about.en.html) [(3 images on digitized microfilm)]{.hint}<a name='PID19-Nf29'></a>
+- [Urena fiber](i/143996/about.en.html) [(34 images on digitized microfilm)]{.hint}<a name='PID19-Ju01'></a>
 
 #### V <a name='id_V'></a>
 
@@ -1565,8 +1565,7 @@ available online.
 - [Wood saccharification](i/231961/about.en.html) [(119 images on digitized microfilm)]{.hint}<a name='PID13-Lm07'></a>
 - [Wood waste](i/232201/about.en.html) [(44 images on digitized microfilm)]{.hint}<a name='PRB01-09'></a>
 - [Wood wool](i/142970/about.en.html) [(37 images on digitized microfilm)]{.hint}<a name='PID16-02'></a>
-- [Wool](i/144043/about.en.html) [(3120 images on digitized microfilm)]{.hint}<a name='PLW05-Wo02'></a>
-- [Wool](i/144042/about.en.html) [(8376 images on digitized microfilm)]{.hint}<a name='PLW05-Wo'></a>
+- [Wool](i/144042/about.en.html) [(11496 images on digitized microfilm)]{.hint}<a name='PLW05-Wo'></a>
 - [Work of art](i/143150/about.en.html) [(485 images on digitized microfilm)]{.hint}<a name='PID04-Kg'></a>
 - [Workwear](i/231261/about.en.html) [(83 images on digitized microfilm)]{.hint}<a name='PID19-Bz11'></a>
 - [Wormseed](i/144046/about.en.html) [(27 images on digitized microfilm)]{.hint}<a name='PLW04-Oe12'></a>

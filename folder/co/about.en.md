@@ -14,9 +14,9 @@ robots: noindex
 
 
 
-In total 10910 folders with 370534 documents and 386379 images from digitized microfilms.
+In total 10918 folders with 370534 documents and 386379 images from digitized microfilms.
 
-For another 19479 companies/institutions exist, according to the holdings information, images on unexplored digitized microfilm (1950-1960) and/or on microfiche (1960-1980) ([separate Liste](maybe_docs.de.html)).
+For another 19471 companies/institutions exist, according to the holdings information, images on unexplored digitized microfilm (1950-1960) and/or on microfiche (1960-1980) ([separate Liste](maybe_docs.de.html)).
 
 
 
@@ -3530,6 +3530,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Ebbw Vale Steel Iron and Coal Co. Ltd.](0489xx/048928/about.en.html)  &#160; [59 documents]{.hint}
 * [Ebreichsdorfer Filzhutfabrik S. &amp; J. Fraenkel AG](0729xx/072956/about.en.html) (1872-1971) &#160; [12 documents]{.hint}
 * [E. Breuninger AG](0423xx/042391/about.en.html) (1881-) &#160; [17 documents]{.hint}
+* [EC Erdölchemie GmbH (Köln)](0072xx/007265/about.en.html)  &#160; [10 images on digitized microfilm]{.hint}
 * [Eckhardt &amp; Co AG](0423xx/042395/about.en.html) (1929-) &#160; [24 documents]{.hint}
 * [Economic Insurance Company Ltd.](0567xx/056760/about.en.html) (1902-) &#160; [19 documents]{.hint}
 * [Ecrémeuses Mélotte](0489xx/048929/about.en.html) (1928-) &#160; [4 documents]{.hint}
@@ -3568,6 +3569,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Egyptian Salt and Soda Co. Ltd. (Alexandria)](0489xx/048945/about.en.html)  &#160; [39 images on digitized microfilm]{.hint}
 * [E. Holtzmann &amp; Cie, Weisenbachfabrik](0419xx/041970/about.en.html) (1883-1997) &#160; [17 documents]{.hint}
 * [Eichbaum-Brauereien AG](0074xx/007427/about.en.html) (1978 - 30.6.2000) &#160; [45 documents + 71 images on digitized microfilm]{.hint}
+* [Eichborn &amp; Co (Nürnberg)](0568xx/056826/about.en.html)  &#160; [17 images on digitized microfilm]{.hint}
 * [Eidgenössische Bank AG](0568xx/056831/about.en.html)  &#160; [154 documents]{.hint}
 * [Eidgenössische Versicherungs AG](0568xx/056832/about.en.html)  &#160; [49 documents]{.hint}
 * [Eigenheim-Bund Niedersachsen e.GmbH](0424xx/042404/about.en.html)  &#160; [1 documents]{.hint}
@@ -3583,7 +3585,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Eisenbahn-Gesellschaft Altona-Kaltenkirchen-Neumünster](0007xx/000723/about.en.html) (1882-) &#160; [48 documents + 28 images on digitized microfilm]{.hint}
 * [Eisenbahn-Gesellschaft Mühlhausen-Ebeleben](0424xx/042416/about.en.html) (1897-) &#160; [9 documents]{.hint}
 * [Eisenbahn-Renten-Bank](0424xx/042417/about.en.html) (1887-) &#160; [90 documents + 21 images on digitized microfilm]{.hint}
-* [Eisenbahn-Verkehrsmittel AG](0074xx/007449/about.en.html) (1899-2002) &#160; [126 documents + -2 images on digitized microfilm]{.hint}
+* [Eisenbahn-Verkehrsmittel AG](0074xx/007449/about.en.html) (1899-2002) &#160; [126 documents]{.hint}
 * [Eisenbahn Wien-Aspang](0424xx/042412/about.en.html) (1881-) &#160; [26 documents]{.hint}
 * [Eisenbau Wyhlen AG](0424xx/042419/about.en.html) (1897-) &#160; [4 documents + 11 images on digitized microfilm]{.hint}
 * [Eisen-Handels- und Industrie AG Greinitz](0447xx/044755/about.en.html) (1906-) &#160; [8 documents]{.hint}
@@ -3592,6 +3594,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Eisen- und Drahtwerk Erlau AG (Aalen)](0074xx/007446/about.en.html)  &#160; [14 images on digitized microfilm]{.hint}
 * [Eisen- und Hüttenwerke AG](0074xx/007447/about.en.html) (1918-) &#160; [93 documents + 125 images on digitized microfilm]{.hint}
 * [Eisen- und Stahl AG](0447xx/044758/about.en.html) (1921-) &#160; [8 documents]{.hint}
+* [Eisen- und Stahlhandel AG (Frankfurt)](0489xx/048952/about.en.html)  &#160; [13 images on digitized microfilm]{.hint}
 * [Eisen- und Stahl Rückversicherungs-AG](0072xx/007211/about.en.html) (1937-) &#160; [13 documents]{.hint}
 * [Eisen- und Stahl Versicherungs-AG](0424xx/042409/about.en.html) (1923-1937) &#160; [2 documents]{.hint}
 * [Eisenwerk Coswig AG](0424xx/042422/about.en.html) (1892-) &#160; [6 documents]{.hint}
@@ -3642,7 +3645,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Elektrische Licht- und Kraftanlagen AG](0424xx/042443/about.en.html) (1897-) &#160; [171 documents]{.hint}
 * [Elektrische Straßenbahn Barmen-Elberfeld](0445xx/044540/about.en.html) (1873-1987) &#160; [16 documents]{.hint}
 * [Elektrische Überland-Zentrale Oberhausen AG](0424xx/042444/about.en.html) (1907-) &#160; [11 documents]{.hint}
-* [Elektrizitäts-Aktiengesellschaft Mitteldeutschland](0076xx/007620/about.en.html) (1929-) &#160; [40 documents + 72 images on digitized microfilm]{.hint}
+* [Elektrizitäts-Aktiengesellschaft Mitteldeutschland](0076xx/007620/about.en.html) (1929-) &#160; [40 documents + 67 images on digitized microfilm]{.hint}
 * [Elektrizitäts-Aktiengesellschaft vorm. Schuckert &amp; Co](0455xx/045596/about.en.html) (1894-1903) &#160; [161 documents]{.hint}
 * [Elektrizitäts-Gesellschaft Eupen und Umgebung AG](0445xx/044504/about.en.html) (1924-) &#160; [10 documents]{.hint}
 * [Elektrizitäts-Lieferungs-Gesellschaft](0424xx/042447/about.en.html) (1896-) &#160; [176 documents]{.hint}
@@ -3716,7 +3719,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Empresas Electricas de Bahía Blanca S.A. (Buenos Aires)](0492xx/049236/about.en.html)  &#160; [157 images on digitized microfilm]{.hint}
 * [Empreza de Reparos Navais Costeira S.A. (Rio de Janeiro)](0506xx/050647/about.en.html)  &#160; [15 images on digitized microfilm]{.hint}
 * [Emschergenossenschaft](0424xx/042484/about.en.html) (1899-) &#160; [73 documents]{.hint}
-* [Emscher-Lippe Bergbau AG (Datteln)](0492xx/049239/about.en.html)  &#160; [1265 images on digitized microfilm]{.hint}
+* [Emscher-Lippe Bergbau AG (Datteln)](0492xx/049239/about.en.html)  &#160; [29 images on digitized microfilm]{.hint}
 * [Emu Bay Railway Co. Ltd. (Melbourne)](0492xx/049241/about.en.html)  &#160; [69 images on digitized microfilm]{.hint}
 * [Endicott-Johnson Corporation (New York, NY)](0570xx/057046/about.en.html)  &#160; [15 images on digitized microfilm]{.hint}
 * [Endogram Tea Co.](0492xx/049246/about.en.html)  &#160; [6 documents]{.hint}
@@ -3776,11 +3779,13 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Erdmannsdorfer AG Flachsgarn-Maschinen-Spinn und Weberei](0425xx/042501/about.en.html) (20.09.1872-) &#160; [93 documents]{.hint}
 * [Erdöl AG](0451xx/045165/about.en.html)  &#160; [5 documents]{.hint}
 * [Erdöl- und Kohle-Verwertungs-Aktien-Gesellschaft](0425xx/042502/about.en.html) (1913-1941) &#160; [37 documents]{.hint}
+* [Erdölwerke Frisia GmbH (Emden)](0571xx/057139/about.en.html)  &#160; [69 images on digitized microfilm]{.hint}
 * [Erfurter Elektrische Strassenbahn](0425xx/042504/about.en.html) (1883-) &#160; [50 documents]{.hint}
 * [Ericsson Telephones Ltd.](0493xx/049391/about.en.html) (1903-) &#160; [32 documents]{.hint}
 * [Eridania, Zuccherifici Nazionali](0975xx/097522/about.en.html)  &#160; [88 images on digitized microfilm]{.hint}
 * [Erie-Lackawanna Inc (New York, NY)](0571xx/057148/about.en.html)  &#160; [678 images on digitized microfilm]{.hint}
 * [Erie Lightning Company](0983xx/098361/about.en.html)  &#160; [7 images on digitized microfilm]{.hint}
+* [Erin Bergbau AG](0571xx/057150/about.en.html)  &#160; [79 images on digitized microfilm]{.hint}
 * [Erinoid Ltd.](0493xx/049393/about.en.html) (1915-) &#160; [32 documents]{.hint}
 * [Erlanger's Ltd (London)](0571xx/057152/about.en.html)  &#160; [34 documents]{.hint}
 * [Ernst Döring &amp; Rückert AG](0425xx/042505/about.en.html) (1889-) &#160; [3 documents]{.hint}
@@ -3814,6 +3819,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Erste Ungarische Allgemeine Assekuranz Gesellschaft (Budapest)](0494xx/049401/about.en.html)  &#160; [144 images on digitized microfilm]{.hint}
 * [Erste Wiener Hotel-AG](0425xx/042519/about.en.html) (1870-) &#160; [12 documents]{.hint}
 * [ERWEGE Großeinkaufsgenossenschaft eGmbH](0460xx/046016/about.en.html) (1921-1948) &#160; [6 documents]{.hint}
+* [Erzbergbau Siegerland (Betzdorf)](0494xx/049403/about.en.html)  &#160; [25 images on digitized microfilm]{.hint}
 * [Erzgebirgische Holzindustrie Aktiengesellschaft](0425xx/042522/about.en.html) (1898-) &#160; [33 documents]{.hint}
 * [Erzgebirgische Steinkohlen-Energie Gesellschaft mbH](0425xx/042523/about.en.html) (1840-1993) &#160; [46 documents]{.hint}
 * [Escher-Wyss-AG](0737xx/073768/about.en.html)  &#160; [37 documents]{.hint}
@@ -3840,6 +3846,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Eurasia Aviation Corporation](0425xx/042532/about.en.html) (1930-1943) &#160; [16 documents]{.hint}
 * [Europäische Allgemeine Rückversicherungs-Gesellschaft](0495xx/049593/about.en.html)  &#160; [7 documents]{.hint}
 * [Europäische Reiseversicherung AG](0081xx/008138/about.en.html) (1919-) &#160; [51 documents]{.hint}
+* [Europa und Übersee Kapitalanlagegesellschaft (Frankfurt am Main)](0495xx/049589/about.en.html)  &#160; [17 images on digitized microfilm]{.hint}
 * [European Electric Corporation of Canada Ltd. (Montreal)](0495xx/049594/about.en.html)  &#160; [7 images on digitized microfilm]{.hint}
 * [Eutin-Lübecker Eisenbahn-Gesellschaft AG](0425xx/042535/about.en.html) (1870-1941) &#160; [330 documents]{.hint}
 * [Evangelische Missionsgesellschaft](0495xx/049596/about.en.html)  &#160; [2 documents]{.hint}
@@ -3968,7 +3975,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Fachgruppe Trinkbranntweinhersteller der Wirtschaftsgruppe Spiritusindustrie](0425xx/042550/about.en.html) (1936-) &#160; [1 documents]{.hint}
 * [Fafnir-Werke AG](0460xx/046025/about.en.html) (1894-1926) &#160; [10 documents]{.hint}
 * [F.A. Günther &amp; Sohn AG](0425xx/042548/about.en.html) (1908-) &#160; [34 documents]{.hint}
-* [Fahlberg-List](0575xx/057531/about.en.html) (1902-) &#160; [134 documents]{.hint}
+* [Fahlberg-List](0575xx/057531/about.en.html) (1902-) &#160; [134 documents + 47 images on digitized microfilm]{.hint}
 * [Fairbairn Lawson Combe Barbour, Ltd.](0575xx/057536/about.en.html) (1812-) &#160; [42 documents]{.hint}
 * [Fairfield Shipbuilding &amp; Engineering Company Ltd](0657xx/065760/about.en.html) (1886-) &#160; [24 documents]{.hint}
 * [F.A. Lange Metallwerke AG](0449xx/044906/about.en.html) (1526-1948) &#160; [20 documents]{.hint}
@@ -4020,7 +4027,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Felten &amp; Guilleaume-Eschweiler Draht AG](0425xx/042568/about.en.html)  &#160; [8 documents]{.hint}
 * [Felten &amp; Guilleaume Fabrik elektrischer Kabel, Stahl und Kupferwerke AG](0425xx/042571/about.en.html) (1900-) &#160; [50 documents + 6 images on digitized microfilm]{.hint}
 * [Felten &amp; Guilleaume Kabel-, Draht- &amp; Drahtseilfabrik Ungarische AG](0657xx/065787/about.en.html)  &#160; [329 images on digitized microfilm]{.hint}
-* [Fendel-Schiffahrts-Aktiengesellschaft](0435xx/043548/about.en.html) (1899-1971) &#160; [67 documents]{.hint}
+* [Fendel-Schiffahrts-Aktiengesellschaft](0435xx/043548/about.en.html) (1899-1971) &#160; [67 documents + 78 images on digitized microfilm]{.hint}
 * [Fenestra-Crittall AG](0425xx/042572/about.en.html)  &#160; [24 documents]{.hint}
 * [Ferdinand Schuchhardt Berliner Fernsprech- und Telegraphenwerk AG](0454xx/045426/about.en.html) (1886-) &#160; [53 documents]{.hint}
 * [Ferdinands-Nordbahn](0727xx/072795/about.en.html) (1836-) &#160; [188 documents]{.hint}
@@ -4065,7 +4072,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Finanzgesellschaft für Brauereiunternehmungen](0729xx/072933/about.en.html) (1929-1937) &#160; [16 documents]{.hint}
 * [Finanziaria Ernesto Breda SpA (Mailand)](0577xx/057723/about.en.html)  &#160; [42 images on digitized microfilm]{.hint}
 * [Finanzierungsgesellschaft für Industrielieferungen AG](0425xx/042584/about.en.html) (1927-) &#160; [40 documents]{.hint}
-* [Finanzierungsgesellschaft für Landkraftmaschinen AG](0425xx/042585/about.en.html) (1926-) &#160; [59 documents]{.hint}
+* [Finanzierungsgesellschaft für Landkraftmaschinen AG](0425xx/042585/about.en.html) (1926-) &#160; [59 documents + 34 images on digitized microfilm]{.hint}
 * [Finanz- und Industrie Trust AG](0658xx/065867/about.en.html)  &#160; [19 documents]{.hint}
 * [Fine Cotton Spinners' and Doublers' Association](0939xx/093901/about.en.html) (1898-1963) &#160; [69 documents]{.hint}
 * [Finelettrica Societa (Rom)](0664xx/066442/about.en.html)  &#160; [42 images on digitized microfilm]{.hint}
@@ -4176,12 +4183,12 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Frankfurter Mühlenwerke AG](0426xx/042616/about.en.html) (1914-) &#160; [12 documents]{.hint}
 * [Frankfurter Sparkasse von 1822](0093xx/009368/about.en.html) (1822-) &#160; [5 documents]{.hint}
 * [Frankfurter Versicherungs AG](0093xx/009369/about.en.html) (1929-) &#160; [44 documents]{.hint}
-* [Fränkische Licht- und Kraftversorgung AG](0426xx/042618/about.en.html) (1923-) &#160; [21 documents]{.hint}
+* [Fränkische Licht- und Kraftversorgung AG](0426xx/042618/about.en.html) (1923-) &#160; [21 documents + 28 images on digitized microfilm]{.hint}
 * [Fränkisches Überlandwerk AG](0092xx/009290/about.en.html) (1912-) &#160; [46 documents]{.hint}
 * [Franklin-Verein Ungarische Literarische Anstalt &amp; Buchdruckerei (Budapest)](0698xx/069806/about.en.html)  &#160; [69 images on digitized microfilm]{.hint}
-* [Frankona Rückversicherungs AG](0096xx/009639/about.en.html) (1886-) &#160; [102 documents]{.hint}
+* [Frankona Rückversicherungs AG](0096xx/009639/about.en.html) (1886-) &#160; [102 documents + 86 images on digitized microfilm]{.hint}
 * [Frankonia Schokoladenwerke](0093xx/009378/about.en.html) (1869-) &#160; [52 documents]{.hint}
-* [Frank'sche Eisenwerke AG, Adolfshütte](0426xx/042621/about.en.html) (1897-) &#160; [25 documents]{.hint}
+* [Frank'sche Eisenwerke AG, Adolfshütte](0426xx/042621/about.en.html) (1897-) &#160; [25 documents + 30 images on digitized microfilm]{.hint}
 * [Fransch Nederlandsche Koloniale Cultuur Maatschappij](0703xx/070304/about.en.html) (1896-) &#160; [22 documents]{.hint}
 * [Franz Braun Aktiengesellschaft](0426xx/042622/about.en.html) (1867-) &#160; [51 documents]{.hint}
 * [Franz Clouth Rheinische Gummiwarenfabrik AG](0048xx/004894/about.en.html) (1862-) &#160; [38 documents]{.hint}
@@ -4234,7 +4241,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Furness-Houlder Argentine Lines Ltd](0706xx/070649/about.en.html) (1914-) &#160; [9 documents]{.hint}
 * [Furness Withy &amp; Co Ltd](0581xx/058128/about.en.html) (1891-) &#160; [162 documents]{.hint}
 * [Furniture Brands International Inc (St. Louis, Mississippi)](0095xx/009555/about.en.html)  &#160; [26 images on digitized microfilm]{.hint}
-* [Fürstenberger Porzellanfabrik](0095xx/009523/about.en.html) (1747-) &#160; [33 documents]{.hint}
+* [Fürstenberger Porzellanfabrik](0095xx/009523/about.en.html) (1747-) &#160; [33 documents + 29 images on digitized microfilm]{.hint}
 * [Fürstliche Wildunger Mineralquellen AG](0426xx/042638/about.en.html) (1908-) &#160; [11 documents]{.hint}
 * [Fürstlich-Fürstenbergische Brauerei AG](0095xx/009527/about.en.html) (1283-) &#160; [15 documents]{.hint}
 * [Fusion des Gaz](0706xx/070652/about.en.html) (1882-) &#160; [2 documents]{.hint}
@@ -4307,7 +4314,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Gebr. Stollwerck AG](0213xx/021366/about.en.html) (1893-) &#160; [205 documents + 1257 images on digitized microfilm]{.hint}
 * [Gebrüder Adt AG](0195xx/019531/about.en.html) (1839-) &#160; [73 documents + 33 images on digitized microfilm]{.hint}
 * [Gebrüder Enderlin, Druckfabrik und mechanische Weberei AG](0426xx/042673/about.en.html) (1901-) &#160; [14 documents]{.hint}
-* [Gebrüder Fahr AG](0426xx/042674/about.en.html) (1830--) &#160; [77 documents]{.hint}
+* [Gebrüder Fahr AG](0426xx/042674/about.en.html) (1830--) &#160; [77 documents + 652 images on digitized microfilm]{.hint}
 * [Gebrüder Goedhart Aktiengesellschaft](0096xx/009649/about.en.html) (1906-) &#160; [158 documents]{.hint}
 * [Gebrüder Junghans AG](0138xx/013885/about.en.html) (1861-) &#160; [159 documents + 1267 images on digitized microfilm]{.hint}
 * [Gebrüder Roeder AG](0451xx/045104/about.en.html) (1866-) &#160; [38 documents]{.hint}
@@ -4919,6 +4926,7 @@ _Metadata about additional folders (without known digitized documents or microfi
 * [Henschel &amp; Sohn AG](0223xx/022379/about.en.html) (1810-1957) &#160; [149 documents]{.hint}
 * [H. E. Proprietary, Ltd.](0499xx/049971/about.en.html) (1901-) &#160; [55 documents]{.hint}
 * [Heraeus-Vacuumschmelze AG](0429xx/042992/about.en.html) (1923-) &#160; [11 documents]{.hint}
+* [Herbert Eklöh GmbH (Köln)](0490xx/049014/about.en.html)  &#160; [25 images on digitized microfilm]{.hint}
 * [Herbig-Haarhaus AG](0429xx/042993/about.en.html) (1844-1970) &#160; [17 documents]{.hint}
 * [Hercules Inc. (Wilmington)](0110xx/011093/about.en.html)  &#160; [92 images on digitized microfilm]{.hint}
 * [Hering Holding AG (Gunzenhausen)](0110xx/011096/about.en.html)  &#160; [13 images on digitized microfilm]{.hint}

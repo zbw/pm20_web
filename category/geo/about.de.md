@@ -1,6 +1,6 @@
 ---
 title: "Mappen nach Ländersystematik"
-modified: 2026-04-27
+modified: 2026-12-08
 backlink: ../about.de.html
 backlink-title: "Mappen nach Systematik"
 fn-stub: about
@@ -10,7 +10,7 @@ fn-stub: about
 # Mappen nach Ländersystematik
 
 
-Insgesamt 369 Systematikstellen, 9201 Sach-Mappen (bis 1949), 4425710 Aufnahmen zu Länder-Sach-Themen auf digitalisierten
+Insgesamt 369 Systematikstellen, 9201 Sach-Mappen (bis 1949), 4425478 Aufnahmen zu Länder-Sach-Themen auf digitalisierten
 Mikrofilmen sowie 2891 Waren-Mappen (bis
 1949).
 

@@ -1,6 +1,6 @@
 ---
 title: "Folders by Country Category System"
-modified: 2026-04-27
+modified: 2026-12-08
 backlink: ../about.en.html
 backlink-title: "Folders by Category system"
 fn-stub: about
@@ -12,7 +12,7 @@ fn-stub: about
 
 
 
-In total 369 categories, 9201 subject folders (until 1949), 4425710 images from digitized microfilms about
+In total 369 categories, 9201 subject folders (until 1949), 4425478 images from digitized microfilms about
 country-subject topics, and 2891 ware folders
 (until 1949).
 

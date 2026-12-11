@@ -16,7 +16,7 @@ robots: noindex,nofollow
 
 
 
-According to holdings information, for the 19479 companies and institutions listed here exist images on unexplored digitized mikrofilms (1950-1960) and/or on microfiche (1960-1980).
+According to holdings information, for the 19471 companies and institutions listed here exist images on unexplored digitized mikrofilms (1950-1960) and/or on microfiche (1960-1980).
 
 **[Folder search with synonyms](https://pm20-search.toolforge.org?lang=en&amp;coll=co)** (via Wikidata)
 
@@ -5665,7 +5665,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [E.C. Cases Ltd (Newport/Mon)](0566xx/056692/about.en.html)  &#160; 
 * [Ecco SA (Levallois Perret)](0072xx/007271/about.en.html) (1964-) &#160; 
 * [ECE Projektmanagement GmbH (Hamburg)](0072xx/007274/about.en.html)  &#160; 
-* [EC Erdölchemie GmbH (Köln)](0072xx/007265/about.en.html)  &#160; 
 * [Echlin Corp (New York, NY)](0567xx/056750/about.en.html)  &#160; 
 * [E.C. Holdings (London)](0566xx/056693/about.en.html)  &#160; 
 * [Eckart-Werke Standard Bronzepulver-Werke Carl Eckart GmbH &amp; Co (Fürth)](0072xx/007284/about.en.html)  &#160; 
@@ -5759,7 +5758,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Ehrenreich Photo-Optical Industries Inc (New York, NY)](0568xx/056825/about.en.html)  &#160; 
 * [Ehrmann AG (Oberschönegg)](0074xx/007426/about.en.html)  &#160; 
 * [E.H. Worlee &amp; Co (Hamburg)](0074xx/007416/about.en.html)  &#160; 
-* [Eichborn &amp; Co (Nürnberg)](0568xx/056826/about.en.html)  &#160; 
 * [Eicher GmbH (Landau)](0568xx/056827/about.en.html)  &#160; 
 * [Eichner Organisation KG (Coburg)](0568xx/056829/about.en.html)  &#160; 
 * [Eickhoff Maschinenfabrik und Eisengießerei mbH (Bochum)](0074xx/007429/about.en.html)  &#160; 
@@ -5781,7 +5779,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Eisen-Rieg AG (Darmstadt)](0568xx/056857/about.en.html)  &#160; 
 * [Eisen- u. Metall KG Lahr &amp; Co.](0489xx/048950/about.en.html)  &#160; 
 * [Eisen- und Stahlwerk Pleissner GmbH (Herzberg)](0568xx/056849/about.en.html)  &#160; 
-* [Eisen u. Stahlhandel AG (Frankfurt)](0489xx/048952/about.en.html)  &#160; 
 * [Eisenwerk Brühl GmbH (Brühl)](0568xx/056858/about.en.html)  &#160; 
 * [Eisenwerke Gaggenau G.m.b.H. (Gaggenau)](0490xx/049011/about.en.html)  &#160; 
 * [Eisenwerk Fraulautern GmbH](0568xx/056859/about.en.html)  &#160; 
@@ -6066,7 +6063,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Erdöl-Raffinerie Duisburg GmbH (Duisburg)](0571xx/057136/about.en.html)  &#160; 
 * [Erdöl-Raffinerie Mannheim GmbH (Mannheim)](0571xx/057137/about.en.html)  &#160; 
 * [Erdöl-Raffinerie Neustadt GmbH &amp; Co oHG (Neustadt)](0571xx/057138/about.en.html)  &#160; 
-* [Erdölwerke Frisia GmbH (Emden)](0571xx/057139/about.en.html)  &#160; 
 * [Erfag AG zur Errichtung und Finanzierung von Anlagegütern (Schwelm)](0571xx/057140/about.en.html)  &#160; 
 * [ERF Ltd (Sandbach)](0077xx/007736/about.en.html)  &#160; 
 * [Erfurt &amp; Sohn oHG, Friedrich (Wuppertal)](0077xx/007738/about.en.html)  &#160; 
@@ -6085,7 +6081,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Erie Technological Products Inc (Erie)](0571xx/057147/about.en.html)  &#160; 
 * [Eri Gesellschaft (Göppingen)](0571xx/057141/about.en.html)  &#160; 
 * [Eriksbergs Mekaniska Verkstads AB (Göteborg)](0571xx/057149/about.en.html)  &#160; 
-* [Erin Bergbau AG](0571xx/057150/about.en.html)  &#160; 
 * [Erismann &amp; Cie GmbH (Breisach)](0571xx/057151/about.en.html)  &#160; 
 * [Erith plc (Hitchin)](0077xx/007748/about.en.html)  &#160; 
 * [Erlanger Stadtwerke AG (Erlangen)](0077xx/007749/about.en.html)  &#160; 
@@ -6122,7 +6117,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Erwin Behr GmbH &amp; Co KG (Wendlingen)](0571xx/057185/about.en.html)  &#160; 
 * [Erwin Mehne GmbH &amp; Co (Heilbronn)](0571xx/057186/about.en.html)  &#160; 
 * [Erzbergbau Porta-Damme Aktiengesellschaft (Dützen)](0494xx/049402/about.en.html)  &#160; 
-* [Erzbergbau Siegerland (Betzdorf)](0494xx/049403/about.en.html)  &#160; 
 * [Erzquellbrauerei Bielstein Haas &amp; Co KG (Wiehl)](0571xx/057189/about.en.html)  &#160; 
 * [Eschem Inc](0571xx/057192/about.en.html)  &#160; 
 * [E. Schwenk Baustoffwerke KG (Ulm)](0566xx/056688/about.en.html)  &#160; 
@@ -6249,7 +6243,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Europa Rückversicherung AG (Köln)](0289xx/028968/about.en.html)  &#160; 
 * [Europa Sachversicherung AG (Köln)](0079xx/007922/about.en.html)  &#160; 
 * [Europ Assistance Versicherungs-AG (München)](0573xx/057307/about.en.html)  &#160; 
-* [Europa und Übersee Kapitalanlagegesellschaft (Frankfurt am Main)](0495xx/049589/about.en.html)  &#160; 
 * [Europa-Valor (Basel)](0082xx/008226/about.en.html)  &#160; 
 * [Europa Versicherungs-Gruppe (Köln)](0079xx/007923/about.en.html)  &#160; 
 * [Europcar Autovermietung GmbH (Hamburg)](0082xx/008230/about.en.html)  &#160; 
@@ -8449,7 +8442,6 @@ According to holdings information, for the 19479 companies and institutions list
 * [Heracles General Cement Co. SA (Lykovrisi)](0110xx/011085/about.en.html)  &#160; 
 * [Heraeus Holding Gmbh](0244xx/024474/about.en.html) (1851-) &#160; 
 * [Heraeus-Schott Quarzschmelze GmbH](0595xx/059520/about.en.html)  &#160; 
-* [Herbert Eklöh GmbH (Köln)](0490xx/049014/about.en.html)  &#160; 
 * [Herbert Kannegießer GmbH &amp; Co (Vlotho)](0595xx/059522/about.en.html)  &#160; 
 * [Herbert Morris Ltd (Loughborough/Leicestershire)](0595xx/059523/about.en.html)  &#160; 
 * [Herbert Porter &amp; Company Ltd (Cape Town)](0595xx/059524/about.en.html)  &#160; 
